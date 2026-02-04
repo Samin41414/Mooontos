@@ -1,0 +1,20 @@
+
+{
+  "name": "Moontos",
+  "short_name": "Moontos",
+  "description": "Professional AI Image Editing Suite. Color effects, HD upscaling, and background removal.",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/fluency/96/sparkling.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#09090b",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
